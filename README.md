@@ -85,7 +85,7 @@ I produce electronic music, experiment with sound design, and enjoy football. Bu
 
 <div align="center">
 
-**Build locally. Automate thoughtfully. Verify everything.**
+**Spread Love - Arnav**
 
 [Explore Azazel Audio](https://azazelaudio.com) · [See my repositories](https://github.com/arnav42069?tab=repositories)
 
