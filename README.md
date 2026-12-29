@@ -6,7 +6,7 @@
 
 I build **local-first AI agents**, developer automation, security research tools, and creative software; from autonomous tool-using LLM workflows to real-time C++ audio plugins.
 
-[GitHub](https://github.com/arnav42069) · [Azazel Audio](https://azazelaudio.com) · [Footyhunt](https://footyhunt.com) · [LinkedIn](https://www.linkedin.com/in/as999/)
+[GitHub](https://github.com/arnav42069) · [Azazel Audio](https://azazelaudio.com) · [Footyhunt](https://footyhunt.com) · [Vexed](https://vexed-duel.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/as999/)
 
 </div>
 
@@ -29,6 +29,7 @@ I build **local-first AI agents**, developer automation, security research tools
 | **Autonomous BlackBox QA Orchestrator** | Iterative agent-assisted coding and QA: issue reproduction, testing, feedback, and repair cycles | Codex, automation, test orchestration, Linux |
 | **[Azazel Audio](https://azazelaudio.com)** | Audio plugin products and a direct-to-customer software storefront | C++, JUCE, DSP, React, Vercel |
 | **[Footyhunt](https://footyhunt.com)** | Football match discovery and coordination platform | Full-stack web engineering, product design |
+| **[Vexed](https://vexed-duel.vercel.app/)** | Real-time 2D spell-dueling game with character-specific abilities and private multiplayer rooms | JavaScript, Canvas, WebRTC, game development |
 | **[WordForge](https://github.com/arnav42069/WordForge)** | Context-aware wordlist generator for authorized auditing and CTF/lab use, with optional local-model integration | Python, Tkinter, Ollama |
 
 ## BlackBox: local AI for security workflows
@@ -44,6 +45,14 @@ BlackBox is my specialized harness for running local models with *real tools* ra
 The **QA Orchestrator** is the next layer: using agent-driven iteration to move from a bug report or screenshot to an implementation change, verification, and another development pass. I’m exploring how to make this repeatable while retaining inspectable logs and clear human control over scope.
 
 *Note: BlackBox and the orchestrator are active development projects; the items above describe their intended architecture and development focus, not a claim of independently audited or production-hardened security software.*
+
+## Vexed
+
+[![Malvado's Supernova finisher in Vexed](assets/malvado-finisher.gif)](https://vexed-duel.vercel.app/)
+
+**[Play Vexed](https://vexed-duel.vercel.app/)** — a browser-based, 2D spell-dueling game with unique character kits, keyboard and mobile touch controls, and private, real-time multiplayer rooms. The combat simulation, sprite animation, visual effects and networking are built with JavaScript, Canvas and WebRTC/PeerJS.
+
+*Malvado's Supernova finisher, captured from the deployed game's own combat simulation and renderer.*
 
 ## Azazel Audio
 
